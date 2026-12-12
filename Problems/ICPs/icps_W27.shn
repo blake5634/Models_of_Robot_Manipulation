@@ -620,16 +620,15 @@ Book Retriever
 A camera, mounted on the robot hand, locates a book on a shelf.  The robot will move to the book and pick it up.
 
 
-\begin{tabular}{cp{2.0in}}
-\includegraphics[width=3.5in]{00482.png}
-&
-\vspace{-1.5in}
+\includegraphics[width=5.5in]{00482.png}
+
+\vspace{0.5in}
 The following relationships are known:
 $
 {^W_BT}, {^C_BT}, {^C_GT}, {^C_{Bk}T}
 $
 Draw the transform graph and find $^W_{Bk}T$.
-\end{tabular}
+
 
 
 <*n>\vspace{0.1in}{\tt SOLUTION: }
